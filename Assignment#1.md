@@ -1,14 +1,14 @@
 # Abstract
-This project is going to be about a flyer for go to a important basketball tournament between three times (Missouri Valley College, Benedictine and Grand View ) in Missouri Valley College. 
+This project is going to be about a flyer to go to an important basketball tournament between three times (Missouri Valley College, Benedictine and Grand View ) in Missouri Valley College. 
 # Introduction
 I am going to create a flyer with information easy to read and clear for attract the attention of the public, in other words, that the public get the message: where is the game, when the three times play and the information about the tickets.
 ## Details of all items used
 I used Publisher and Github.
 ## Problem statement 
-The only disadvantages that I think that it would be a problem about the flyer, is if I put my flyer in all the doors or windows and then rain. For that, I put a bar code, because maybe the flyer can be wet, and that is a huge problem because people have to know all the information. 
+The only disadvantage that I think that it would be a problem about the flyer, is if I put my flyer in all the doors or windows and then rain. For that, I put a bar code, because maybe the flyer can be wet, and that is a huge problem because people have to know all the information. 
 # Methodology
 
-First of all,(first screenshot), I wrote the title “Basketball Tournament” in the flyer. I used Times New Roman 58, and then I wrote behind the title the date that the tournament is going to be, that is Monday 14, September. Then, I used some shapes. In the yellow one I put the place (Burns Gym) and what time is going to be this tournament. Also, I put a  bar code, that if you click you can go to a website with extra-information. 
+First of all,(first screenshot), I wrote the title “Basketball Tournament” in the flyer. I used Times New Roman 58, and then I wrote behind the title the date that the tournament is going to be, that is Monday 14, September. Then, I used some shapes. In the yellow one I put the place (Burns Gym) and what time is going to be this tournament. Also, I put a  barcode, that if you click you can go to a website with extra-information. 
 
 Secondly, (second screenshot), I add the schedule about the games with pictures that I inserted. As you can see there are three games.At the bottom of the flyer, I made a hyperlink for the live stream of the game so the audience can watch online also added information on the link about the basketball tournament.
 
@@ -19,11 +19,11 @@ Attract the attention of the public, in other words, that the public get the mes
 ![](https://i.postimg.cc/NMXcFQkg/3.png)
 ![](https://i.postimg.cc/yNtK7D9Q/4.png)
 # Results
-Thought this flyer, the result is going to be the people that are interested to go to this game, they have the necessary information to go: the schedule, the prices, the places, some rules...
+Though this flyer, the result is going to be the people that are interested to go to this game, they have the necessary information to go: the schedule, the prices, the places, some rules...
 # Conclusion
-This flyer is very useful because contain all the information necessary.
+This flyer is very useful because it contains all the information necessary.
 # Future work
-I hope to do more projects as this because this one is simple but very successful for know all the information.
+I hope to do more projects like this because this one is simple but very successful to know all the information.
 # References
-Publisher and college.logos in the website for get the pictures.
+Publisher and college.logos in the website to get the pictures.
 
