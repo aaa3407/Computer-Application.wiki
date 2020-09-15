@@ -5,9 +5,8 @@ I am going to create a flyer with information easy to read and clear for attract
 ## Details of all items used
 I used Publisher and Github.
 ## Problem statement 
-The only disadvantage that I think that it would be a problem about the flyer, is if I put my flyer in all the doors or windows and then rain. For that, I put a bar code, because maybe the flyer can be wet, and that is a huge problem because people have to know all the information. 
+The lack of public in the game or lack of publicity in the flyer because we can have a huge disadvantage that I think that it would be a problem about the flyer, is if I put my flyer in all the doors or windows and then rain. For that, I put a barcode, because maybe the flyer can be wet, and that is a huge problem because people have to know all the information. 
 # Methodology
-
 First of all,(first screenshot), I wrote the title “Basketball Tournament” in the flyer. I used Times New Roman 58, and then I wrote behind the title the date that the tournament is going to be, that is Monday 14, September. Then, I used some shapes. In the yellow one I put the place (Burns Gym) and what time is going to be this tournament. Also, I put a  barcode, that if you click you can go to a website with extra-information. 
 
 Secondly, (second screenshot), I add the schedule about the games with pictures that I inserted. As you can see there are three games.At the bottom of the flyer, I made a hyperlink for the live stream of the game so the audience can watch online also added information on the link about the basketball tournament.
