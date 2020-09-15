@@ -17,6 +17,7 @@ Attract the attention of the public, in other words, that the public get the mes
 # Results
 Thought this flyer, the result is going to be the people that are interested to go to this game, they have the necessary information for go: the schedule, the prices, the places, some rules...
 # Conclusion
-
+This flyer is very useful because contain all the information necessary.
 # Future work
 # References
+Publisher and college logos in the website.
