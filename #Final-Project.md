@@ -35,5 +35,5 @@ DPS Tablets was created to help embrace the importance of knowledge and of educa
 
 
 # <u> References </u>
-ttps://www.google.com/search?q=DPS+tablet+pictures&source=lnms&tbm=isch&sa=X&ved=0ahUKEwi40rywmI3fAhUo9IMKHQNBCOoQ_AUIDigB&biw=1366&bih=657#imgrc=0TWKXNe2av_nIM
+https://www.google.com/search?q=DPS+tablet+pictures&source=lnms&tbm=isch&sa=X&ved=0ahUKEwi40rywmI3fAhUo9IMKHQNBCOoQ_AUIDigB&biw=1366&bih=657#imgrc=0TWKXNe2av_nIM
 https://www.google.com/search?q=DPS+tablet+pictures&source=lnms&tbm=isch&sa=X&ved=0ahUKEwi40rywmI3fAhUo9IMKHQNBCOoQ_AUIDigB&biw=1366&bih=657#imgrc=rSSAdGD3ySiFjM
